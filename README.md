@@ -8,3 +8,4 @@ https://www.freecodecamp.org/learn/full-stack-developer/
 - Cafe Menu Workshop https://www.freecodecamp.org/learn/full-stack-developer/workshop-cafe-menu/step-1
 - Business Card Lab https://www.freecodecamp.org/learn/full-stack-developer/lab-business-card/design-a-business-card
 - Stylized To-Do List Lab https://www.freecodecamp.org/learn/full-stack-developer/lab-stylized-to-do-list/build-a-stylized-to-do-list 
+- Blog Post Card Lab https://www.freecodecamp.org/learn/full-stack-developer/lab-blog-post-card/lab-blog-post-card
