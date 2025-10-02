@@ -1,0 +1,51 @@
+
+/* Other aesthetic components (optional) */
+
+body {
+  font-family: Georgia;
+  background-color: #E6CCFF;
+  color: #1A0033;
+}
+
+h1 {
+  color: #7300E6;
+  font-size: 32px;
+}
+
+.todo {
+  width: 300px;
+    background-color: #F2E6FF;  
+    padding: 50px;
+    margin-top: 80px;
+    text-align: center;
+    font-size: 18px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Customised line height for aesthetics (optional) */
+li {
+  line-height: 2;
+}
+
+
+/* Link States Customisation (required)*/
+a {
+  text-decoration: none;
+}
+a:link {
+  color: #33BBFF; 
+}
+a:visited {
+  color: #8C19FF;
+}
+a:hover {
+  color: #66CCFF;
+}
+a:focus {
+  color: #33FFFF;
+  outline: dotted;
+}
+a:active {
+  color: #FF4D6A;
+}
